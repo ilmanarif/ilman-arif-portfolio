@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Mencegah flash tema sebelum render
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (dark) document.documentElement.classList.add("dark");
+          document.documentElement.style.colorScheme = dark ? "dark" : "light";
+        } catch (e) {}
+      })();
+    </script>
+    <title>Ilman Arif | QA Automation Engineer</title>
+    <meta
+      name="description"
+      content="Portofolio Ilman Arif, QA Automation Engineer dengan 7 tahun pengalaman IT (perbankan, pemerintahan, BUMN), spesialis Selenium Java, Cucumber BDD, Allure Report, SAP Cyclone, dan mantan Java Backend Developer."
+    />
+    <meta name="author" content="Ilman Arif" />
+    <meta
+      name="keywords"
+      content="Ilman Arif, QA Automation Engineer, Selenium Java, Cucumber, Gherkin, BDD, Allure Report, Cyclone SAP, Java Spring Boot, PostgreSQL, Karawang, BCA, WIKA, BKKBN"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1d4ed8" />
+    <link rel="canonical" href="https://ilmanarif.dev/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d4ed8'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3EIA%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Ilman Arif | QA Automation Engineer" />
+    <meta
+      property="og:description"
+      content="QA Automation Engineer dengan 7 tahun pengalaman di industri IT (perbankan, pemerintahan, BUMN) dengan latar belakang kuat Java Backend."
+    />
+    <meta property="og:url" content="https://ilmanarif.dev/" />
+    <meta property="og:site_name" content="Ilman Arif Portfolio" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ilman Arif | QA Automation Engineer" />
+    <meta
+      name="twitter:description"
+      content="QA Automation Engineer dengan 7 tahun pengalaman di industri IT (perbankan, pemerintahan, BUMN) dengan latar belakang kuat Java Backend."
+    />
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ilman Arif",
+        "jobTitle": "QA Automation Engineer",
+        "email": "mailto:ilman.arif29@gmail.com",
+        "telephone": "+6285710123455",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Karawang",
+          "addressRegion": "Jawa Barat",
+          "addressCountry": "ID"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universitas Singaperbangsa Karawang"
+        },
+        "knowsAbout": [
+          "QA Automation",
+          "Selenium Java",
+          "Cucumber BDD",
+          "Gherkin",
+          "JUnit",
+          "Allure Report",
+          "Cyclone SAP",
+          "Java Spring Boot",
+          "PostgreSQL",
+          "Red Hat OpenShift"
+        ],
+        "sameAs": [
+          "https://github.com/ilmanarif",
+          "https://www.linkedin.com/in/ilmanarif"
+        ]
+      }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
